@@ -1,0 +1,9 @@
+# Dataset Directory
+
+Place your dataset files here. The dataset is ignored by git to prevent committing large files.
+
+Expected files:
+- `images_train/`
+- `images_val/`
+- `labels_train_updated.csv`
+- `labels_val_updated.csv`
